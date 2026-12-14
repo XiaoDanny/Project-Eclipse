@@ -8,7 +8,7 @@ Project Eclipse is a mod for Halo: The Master Chief Collection (PC, Steam) that 
 
 - **No Input Lag:** Responsive movement, aiming and combat for online Campaign clients.
 - **16-Player Campaign Co-op:** Experience Halo: Reach's Campaign with up to 16 Spartans.
-- **Escalation Mode:** Take on larger Covenant forces, additional dropships and expanded encounters that scale with your fireteam. Designed for larger groups, with an option to disable scaling.
+- **Escalation Mode (optional, off by default):** On Winter Contingency, take on larger Covenant forces, additional dropships and expanded encounters that scale with your fireteam. With Escalation off, every mission plays as the original Campaign.
 
 ## Download & Installation
 
@@ -20,13 +20,13 @@ Installation instructions, supported game versions and known issues are provided
 
 ## Community
 
-Join the [Project Eclipse Discord](https://discord.gg/YtPR7f3X6) for updates, feedback, bug reports and community playtests.
+Join the [Project Eclipse Discord](https://discord.gg/kzuFkd8gn) for updates, feedback, bug reports and community playtests.
 
 ## Credits
 
 Developed by XiaoDanny.
 
-Project Eclipse uses infrastructure derived in part from [Alpha Ring](https://github.com/WinterSquire/AlphaRing) by WinterSquire and contributors, alongside [MinHook](https://github.com/TsudaKageyu/minhook) and [spdlog](https://github.com/gabime/spdlog). Applicable third-party license notices accompany releases.
+Project Eclipse uses infrastructure derived in part from [Alpha Ring](https://github.com/WinterSquire/AlphaRing) by WinterSquire and contributors, alongside [MinHook](https://github.com/TsudaKageyu/minhook), [spdlog](https://github.com/gabime/spdlog) and [Dear ImGui](https://github.com/ocornut/imgui). Applicable third-party license notices accompany releases.
 
 ## Disclaimer
 
