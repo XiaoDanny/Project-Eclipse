@@ -20,7 +20,7 @@ Installation instructions, supported game versions and known issues are provided
 
 ## Community
 
-Join the [Project Eclipse Discord](https://discord.gg/kzuFkd8gn) for updates, feedback, bug reports and community playtests.
+Join the [Project Eclipse Discord](https://discord.gg/DJK9M7EyB3) for updates, feedback, bug reports and community playtests.
 
 ## Credits
 
